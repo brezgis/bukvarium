@@ -1,10 +1,14 @@
+<div align="center">
+
 # БУКВАРИУМ
 
 This is Conway's Game of Life, except that the cells are Cyrillic letters.
 
 **Watch it at [automata.brezgis.com](https://automata.brezgis.com).**
 
-![Zooming in on colonies of coloured Cyrillic letters and drawing new ones, with teal ghosts where letters used to be](screenshots/demo.webp)
+<img src="screenshots/demo.webp" alt="Zooming in on colonies of coloured Cyrillic letters and drawing new ones, with teal ghosts where letters used to be" width="100%">
+
+</div>
 
 The rule is plain B3/S23 on an infinite plane. Every live cell is a 7×9 pixel letter, coloured by its phonetic
 class. A newborn cell inherits the letter of one of its three parents and a survivor keeps its own, so lineages
@@ -39,7 +43,7 @@ drop shadows from Minecraft.
 
 ## Радиола
 
-<img src="screenshots/radiola.png" align="right" width="240" alt="The radiola panel, with a pixel cover and karaoke lines">
+<p align="center"><img src="screenshots/radiola.png" alt="The radiola panel, with a pixel cover and karaoke lines" width="260"></p>
 
 There are four songs *почти по мотивам Аквариума*, written for this page and about it.
 
